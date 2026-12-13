@@ -2,41 +2,6 @@
  "username": "manyashri1901",
  "days": [
   {
-   "date": "2025-12-07",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-08",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-09",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-10",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-11",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-12",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-13",
-   "count": 0,
-   "level": 0
-  },
-  {
    "date": "2025-12-14",
    "count": 0,
    "level": 0
@@ -1853,14 +1818,19 @@
   },
   {
    "date": "2026-12-12",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-12-13",
    "count": 0,
    "level": 0
   }
  ],
  "stats": {
-  "total": 226,
-  "current_streak": 36,
-  "longest_streak": 36,
+  "total": 227,
+  "current_streak": 37,
+  "longest_streak": 37,
   "best_day": {
    "date": "2026-10-05",
    "count": 15
@@ -1878,7 +1848,7 @@
    "2026-09": 1,
    "2026-10": 120,
    "2026-11": 31,
-   "2026-12": 30
+   "2026-12": 31
   }
  }
 }
